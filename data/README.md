@@ -1,0 +1,3 @@
+# Local dataset
+Obtain the dataset separately, subject to its terms. Original Kaggle listing: https://www.kaggle.com/datasets/nvarisha/global-cybersecurity-threats-20152024 (reported unavailable). Recovered mirror: https://raw.githubusercontent.com/FlazeFy2/DS-Global_Cybersecurity_Threats/main/Global_Cybersecurity_Threats_2015-2024.csv
+Save as `data/Global_Cybersecurity_Threats_2015-2024.csv`. If downloaded as plain text, rename a copy; do not change contents. Recovered upload SHA-256: `6973b12d5b6c8164e445731ec81c1bd02f71054c843e5e6938780829f4f72389`. Line ending changes may alter the hash. Original provenance, real/synthetic status and license are not verified. Do not commit the CSV.
